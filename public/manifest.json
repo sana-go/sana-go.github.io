@@ -1,0 +1,36 @@
+{
+  "name": "智能课程表",
+  "short_name": "课程表",
+  "description": "智能课程表管理应用",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#646cff",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "48x48 72x72 96x96 128x128 256x256 512x512",
+      "type": "image/x-icon",
+      "purpose": "any"
+    }
+  ],
+  "orientation": "portrait",
+  "categories": ["education", "productivity"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "课程表",
+      "short_name": "课表",
+      "description": "查看课程表",
+      "url": "/?tab=schedule",
+      "icons": [{ "src": "favicon.ico", "sizes": "192x192" }]
+    },
+    {
+      "name": "课程管理",
+      "short_name": "课程",
+      "description": "管理课程",
+      "url": "/?tab=courses",
+      "icons": [{ "src": "favicon.ico", "sizes": "192x192" }]
+    }
+  ]
+}

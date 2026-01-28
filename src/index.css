@@ -1,0 +1,83 @@
+/* 基础样式重置 */
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* 确保在移动设备上的正确显示 */
+@media (max-width: 768px) {
+  body {
+    place-items: stretch;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
+
+/* 移除默认的按钮样式 */
+button {
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+/* 移除默认的输入框样式 */
+input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  outline: none;
+}
+
+/* 移除默认的列表样式 */
+ul, ol {
+  list-style: none;
+}
+
+/* 移除默认的链接样式 */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 确保图片响应式 */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 滚动行为 */
+html {
+  scroll-behavior: smooth;
+}
